@@ -1,0 +1,16 @@
+{
+  "dependencies": {
+    "@tailwindcss/vite": "^4.1.18",
+    "@tailwindplus/elements": "^1.0.22"
+  },
+  "devDependencies": {
+    "tailwindcss": "4.1",
+    "vite": "^7.3.0",
+    "vite-plugin-elm": "^3.0.1"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  }
+}
